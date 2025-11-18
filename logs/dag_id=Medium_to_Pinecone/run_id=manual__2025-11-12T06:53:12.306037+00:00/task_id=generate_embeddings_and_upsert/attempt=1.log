@@ -1,0 +1,140 @@
+[2025-11-12T07:13:29.919+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-11-12T07:13:29.924+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Medium_to_Pinecone.generate_embeddings_and_upsert manual__2025-11-12T06:53:12.306037+00:00 [queued]>
+[2025-11-12T07:13:29.927+0000] {taskinstance.py:2612} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Medium_to_Pinecone.generate_embeddings_and_upsert manual__2025-11-12T06:53:12.306037+00:00 [queued]>
+[2025-11-12T07:13:29.927+0000] {taskinstance.py:2865} INFO - Starting attempt 1 of 2
+[2025-11-12T07:13:29.930+0000] {taskinstance.py:2888} INFO - Executing <Task(_PythonDecoratedOperator): generate_embeddings_and_upsert> on 2025-11-12 06:53:12.306037+00:00
+[2025-11-12T07:13:29.937+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=5311) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-11-12T07:13:29.936+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'Medium_to_Pinecone', 'generate_embeddings_and_upsert', 'manual__2025-11-12T06:53:12.306037+00:00', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/build_pinecone.py', '--cfg-path', '/tmp/tmp7kjrp06o']
+[2025-11-12T07:13:29.938+0000] {standard_task_runner.py:105} INFO - Job 18: Subtask generate_embeddings_and_upsert
+[2025-11-12T07:13:29.938+0000] {standard_task_runner.py:72} INFO - Started process 5324 to run task
+[2025-11-12T07:13:29.956+0000] {task_command.py:467} INFO - Running <TaskInstance: Medium_to_Pinecone.generate_embeddings_and_upsert manual__2025-11-12T06:53:12.306037+00:00 [running]> on host 4f1eacd1f302
+[2025-11-12T07:13:29.983+0000] {taskinstance.py:3131} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Medium_to_Pinecone' AIRFLOW_CTX_TASK_ID='generate_embeddings_and_upsert' AIRFLOW_CTX_EXECUTION_DATE='2025-11-12T06:53:12.306037+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-12T06:53:12.306037+00:00'
+[2025-11-12T07:13:29.984+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-11-12T07:13:29.995+0000] {SentenceTransformer.py:227} INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2025-11-12T07:13:37.919+0000] {logging_mixin.py:190} INFO - Generating embeddings...
+[2025-11-12T07:13:40.566+0000] {logging_mixin.py:190} INFO - Processing batch 1/25
+[2025-11-12T07:13:40.573+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:40.732+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  6.33it/s]
+[2025-11-12T07:13:40.833+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 12.71it/s]
+[2025-11-12T07:13:40.847+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 14.60it/s]
+[2025-11-12T07:13:43.207+0000] {logging_mixin.py:190} INFO - Processing batch 2/25
+[2025-11-12T07:13:43.215+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:43.363+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 13.65it/s]
+[2025-11-12T07:13:43.421+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 19.51it/s]
+[2025-11-12T07:13:43.712+0000] {logging_mixin.py:190} INFO - Processing batch 3/25
+[2025-11-12T07:13:43.715+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:43.843+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 15.60it/s]
+[2025-11-12T07:13:43.903+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 21.26it/s]
+[2025-11-12T07:13:44.264+0000] {logging_mixin.py:190} INFO - Processing batch 4/25
+[2025-11-12T07:13:44.271+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:44.392+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.31it/s]
+[2025-11-12T07:13:44.494+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 14.48it/s]
+[2025-11-12T07:13:44.519+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 16.16it/s]
+[2025-11-12T07:13:44.882+0000] {logging_mixin.py:190} INFO - Processing batch 5/25
+[2025-11-12T07:13:44.889+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:45.001+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  9.01it/s]
+[2025-11-12T07:13:45.102+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 15.10it/s]
+[2025-11-12T07:13:45.113+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.88it/s]
+[2025-11-12T07:13:45.403+0000] {logging_mixin.py:190} INFO - Processing batch 6/25
+[2025-11-12T07:13:45.410+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:45.528+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.52it/s]
+[2025-11-12T07:13:45.637+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 14.11it/s]
+[2025-11-12T07:13:45.649+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 16.80it/s]
+[2025-11-12T07:13:45.970+0000] {logging_mixin.py:190} INFO - Processing batch 7/25
+[2025-11-12T07:13:45.978+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:46.123+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 13.84it/s]
+[2025-11-12T07:13:46.197+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 18.26it/s]
+[2025-11-12T07:13:46.497+0000] {logging_mixin.py:190} INFO - Processing batch 8/25
+[2025-11-12T07:13:46.501+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:46.648+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  6.84it/s]
+[2025-11-12T07:13:46.815+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00,  9.99it/s]
+[2025-11-12T07:13:46.845+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 11.63it/s]
+[2025-11-12T07:13:47.160+0000] {logging_mixin.py:190} INFO - Processing batch 9/25
+[2025-11-12T07:13:47.168+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:47.353+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  5.44it/s]
+[2025-11-12T07:13:47.465+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 11.22it/s]
+[2025-11-12T07:13:47.480+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 12.88it/s]
+[2025-11-12T07:13:47.774+0000] {logging_mixin.py:190} INFO - Processing batch 10/25
+[2025-11-12T07:13:47.782+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:47.932+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  6.72it/s]
+[2025-11-12T07:13:48.034+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 13.06it/s]
+[2025-11-12T07:13:48.046+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 15.18it/s]
+[2025-11-12T07:13:48.504+0000] {logging_mixin.py:190} INFO - Processing batch 11/25
+[2025-11-12T07:13:48.512+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:48.652+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 14.34it/s]
+[2025-11-12T07:13:48.713+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 19.91it/s]
+[2025-11-12T07:13:49.001+0000] {logging_mixin.py:190} INFO - Processing batch 12/25
+[2025-11-12T07:13:49.008+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:49.154+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 13.75it/s]
+[2025-11-12T07:13:49.216+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 19.26it/s]
+[2025-11-12T07:13:49.501+0000] {logging_mixin.py:190} INFO - Processing batch 13/25
+[2025-11-12T07:13:49.505+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:49.608+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  9.79it/s]
+[2025-11-12T07:13:49.724+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 14.37it/s]
+[2025-11-12T07:13:49.737+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.33it/s]
+[2025-11-12T07:13:50.035+0000] {logging_mixin.py:190} INFO - Processing batch 14/25
+[2025-11-12T07:13:50.042+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:50.158+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.63it/s]
+[2025-11-12T07:13:50.263+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 14.58it/s]
+[2025-11-12T07:13:50.274+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.28it/s]
+[2025-11-12T07:13:50.637+0000] {connectionpool.py:870} WARNING - Retrying (JitterRetry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /vectors/upsert
+[2025-11-12T07:13:51.693+0000] {logging_mixin.py:190} INFO - Processing batch 15/25
+[2025-11-12T07:13:51.695+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:52.042+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:01,  2.88it/s]
+[2025-11-12T07:13:52.209+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00,  6.60it/s]
+[2025-11-12T07:13:52.242+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00,  7.31it/s]
+[2025-11-12T07:13:52.773+0000] {logging_mixin.py:190} INFO - Processing batch 16/25
+[2025-11-12T07:13:52.775+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:52.914+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 14.47it/s]
+[2025-11-12T07:13:52.968+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 20.75it/s]
+[2025-11-12T07:13:53.504+0000] {logging_mixin.py:190} INFO - Processing batch 17/25
+[2025-11-12T07:13:53.510+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:53.650+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  7.14it/s]
+[2025-11-12T07:13:53.752+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 13.51it/s]
+[2025-11-12T07:13:53.764+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 15.80it/s]
+[2025-11-12T07:13:54.207+0000] {logging_mixin.py:190} INFO - Processing batch 18/25
+[2025-11-12T07:13:54.213+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:54.338+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.05it/s]
+[2025-11-12T07:13:54.448+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 18.77it/s]
+[2025-11-12T07:13:54.449+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.04it/s]
+[2025-11-12T07:13:54.787+0000] {logging_mixin.py:190} INFO - Processing batch 19/25
+[2025-11-12T07:13:54.791+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:54.930+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  7.21it/s]
+[2025-11-12T07:13:55.031+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 13.67it/s]
+[2025-11-12T07:13:55.043+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 15.87it/s]
+[2025-11-12T07:13:55.336+0000] {logging_mixin.py:190} INFO - Processing batch 20/25
+[2025-11-12T07:13:55.341+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:55.468+0000] {logging_mixin.py:190} WARNING - Batches:  50%|#####     | 2/4 [00:00<00:00, 15.85it/s]
+[2025-11-12T07:13:55.524+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 21.97it/s]
+[2025-11-12T07:13:55.834+0000] {logging_mixin.py:190} INFO - Processing batch 21/25
+[2025-11-12T07:13:55.840+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:56.020+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  5.56it/s]
+[2025-11-12T07:13:56.134+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 15.43it/s]
+[2025-11-12T07:13:56.134+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 13.60it/s]
+[2025-11-12T07:13:56.625+0000] {logging_mixin.py:190} INFO - Processing batch 22/25
+[2025-11-12T07:13:56.632+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:56.769+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  7.32it/s]
+[2025-11-12T07:13:56.875+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 13.40it/s]
+[2025-11-12T07:13:56.887+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 15.75it/s]
+[2025-11-12T07:13:57.358+0000] {logging_mixin.py:190} INFO - Processing batch 23/25
+[2025-11-12T07:13:57.365+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:57.481+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.73it/s]
+[2025-11-12T07:13:57.590+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 19.51it/s]
+[2025-11-12T07:13:57.590+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.83it/s]
+[2025-11-12T07:13:57.880+0000] {logging_mixin.py:190} INFO - Processing batch 24/25
+[2025-11-12T07:13:57.887+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:58.005+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.54it/s]
+[2025-11-12T07:13:58.110+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 19.77it/s]
+[2025-11-12T07:13:58.111+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.97it/s]
+[2025-11-12T07:13:58.405+0000] {logging_mixin.py:190} INFO - Processing batch 25/25
+[2025-11-12T07:13:58.411+0000] {logging_mixin.py:190} WARNING - Batches:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-11-12T07:13:58.530+0000] {logging_mixin.py:190} WARNING - Batches:  25%|##5       | 1/4 [00:00<00:00,  8.46it/s]
+[2025-11-12T07:13:58.632+0000] {logging_mixin.py:190} WARNING - Batches:  75%|#######5  | 3/4 [00:00<00:00, 14.65it/s]
+[2025-11-12T07:13:58.638+0000] {logging_mixin.py:190} WARNING - Batches: 100%|##########| 4/4 [00:00<00:00, 17.67it/s]
+[2025-11-12T07:13:58.955+0000] {logging_mixin.py:190} INFO - Successfully upserted 2498 records to Pinecone
+[2025-11-12T07:13:58.958+0000] {python.py:240} INFO - Done. Returned value was: semantic-search-fast
+[2025-11-12T07:13:58.973+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-11-12T07:13:58.973+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=Medium_to_Pinecone, task_id=generate_embeddings_and_upsert, run_id=manual__2025-11-12T06:53:12.306037+00:00, execution_date=20251112T065312, start_date=20251112T071329, end_date=20251112T071358
+[2025-11-12T07:13:59.027+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-11-12T07:13:59.037+0000] {taskinstance.py:3900} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-11-12T07:13:59.039+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
